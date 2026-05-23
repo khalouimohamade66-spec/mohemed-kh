@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "poppins", serif;
+}
+
+.logoimg{
+    width: 120px;
+    height: auto;
+}
+body{
+    background-color: #121212
+}
+body{
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #0B0B0B, #1A1208, #000000);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.navigation ul {
+    display: flex;
+    list-style-type: none;
+    gap: 2rem ;
+}
+.navigation a{
+    text-decoration: none;
+    color: #f5f5f5;
+}
+.navigation a:hover{
+    
+    color: #47472fd0;
+}
+
+ hr{
+    opacity: 10%;
+ }   
+.heroimg{
+    width: 400px;
+    height: auto;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+.herosub{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.name{
+    font-size: 3rem;
+    color: #f5f5f5;
+}
+.title{
+    font-size: 4rem;
+    color: #4b3415ee;
+}
+.herobtns{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.hireme{
+    background-color: #7a4a0f;
+    color: #f5f5f5;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: 0px 4px 4px #000000;
+}
+.aboutme{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+    gap: 10rem;
+}
+.textcontainer{
+    display: flex;
+    flex-direction: column;
+}
+.texttitle{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+.aboutname{
+    color: #f5f5f5;
+}
+.abouttitle{
+    color: #7a4a0f;
+}
+.aboutmepar{
+    text-align: justify;
+    color: #9c8976;
+}
+.aboutmeimg{
+    width: 350px;
+
+}
+.works{
+    padding: 10rem 10rem;
+margin: 5rem 0rem;
+}
+.workcontaine{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left ;
+    margin: 5rem auto;
+}
+.projecttitle {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 5px;
+    font-size: 2rem;
+}
+.works ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+}
+.works li{
+    border-radius: 16px;
+    background-color: #1A1208;
+    backdrop-filter: blur(4px);
+    padding: 1rem 4rem;
+}
+.worksimg{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.2s;
+}
+.works li :hover{
+    transform: scale(1.5);
+}
+.contactcontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.socialmedia{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+.socialmedia a{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 50px;
+    background-color: #2c2c2c;
+    backdrop-filter: blur(4px);
+    padding: 1rem;
+}
+.socialmedia img{
+    width: 30px;
+    height: 30px;
+}
+footer{
+    color: #f5f5f5;
+    padding: 2rem;
+    text-align: center;
+}
+@media (max-width: 1023px){
+header{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.hero{
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.heroimg{
+    width: 350px;
+}
+.name,.title{
+    font-size: 2rem;
+}
+.aboutme{
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 2rem;
+}
+.textcontainer{
+    align-items: center;
+    margin: 0rem 5rem;
+    gap: 1rem;
+
+}
+.aboutname,.abouttitle{
+    font-size: 2rem;
+}
+.light{
+    width: 60px;
+}
+.aboutmeimg{
+    width: 400px;
+}
+.works{padding: 0;}
+.workcontaine{
+    padding: 5rem 0rem; 
+    gap: 3rem;
+}
+.projecttitle{margin-left: 1rem;}
+.works ul{
+    flex-direction: column;
+    gap: 1rem;
+}
+.contactcontainer{
+    margin: 10 rem 5rem;
+    gap: 2rems;
+}
+.socialmedia{
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 0;
+}
+}
