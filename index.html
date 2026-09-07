@@ -1,98 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css"/>
-    <title>Document</title>
-  </head>
-    
-    <body>
-      
-         <header>
-              <img class="logoimg" src="mk.png" alt="mk logo"\>
-            <nav class="navigation">
-               <ul>
-                 <li><a href="#aboutme">About me</a></li>
-                 <li><a href="#myworks ">My works</a></li>
-                 <li><a href="#contactme">contact</a></li>
-               </ul>
 
+    <title>Mohemad Kheloui | Portfolio</title>
 
-            </nav>
-         </header>
-           <hr />
-           <section class="hero">
-           <div class="herosub">
-            <h1 class="name">I'm Mohemad</h1>
-            <h1 class="title">a brginner software engineer</h1>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+    <!-- Background Stars -->
+    <div class="stars"></div>
+    <div class="stars stars2"></div>
+    <div class="stars stars3"></div>
+
+    <!-- NAVBAR -->
+    <header>
+        <a href="#" class="logo">
+            <img class="logoimg" src="mk.png" alt="MK logo">
+        </a>
+
+        <nav class="navigation">
+            <ul>
+                <li><a href="#aboutme">About Me</a></li>
+                <li><a href="#myworks">My Works</a></li>
+                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#contactme">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="herosub">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1 class="name">
+                I'm <span>Mohemad</span>
+            </h1>
+
+            <h2 class="title">
+                A Beginner Software Engineer
+            </h2>
+
+            <p class="hero-description">
+                I love technology, software development, creativity,
+                and learning new things every day.
+            </p>
+
             <div class="herobtns">
-                <a class="hireme" href="#contactme">Hire me</a>
-            </div>
-           </div>
-           <img src="hero.png" alt="hero image" class="heroimg"/>
-           </section>
-           <section class="aboutme" id="aboutme">
-            <img  src="me.png" alt="aboutme image" class="aboutmeimg">
-            <div class="textcontainer">
-              <div class="texttitle">
-                <h1 class="aboutname">about</h1>
-                <h1 class="abouttitle">me</h1>
-              </div>
-              <p class="aboutmepar">
-              Hey , I'm Mohammed, a boy who loves technology and wants to join an artificial intelligence 
-              university in the future. I'm a first-class sports boy where I practice bodybuilding, talented in
-               boxing, and a lover of experiences and learning.
+                <a class="hireme" href="#contactme">
+                    Hire Me
+                </a>
 
-              </p>
-
+                <a class="outlinebtn" href="#myworks">
+                    My Works
+                </a>
             </div>
-           </section>
-           <section class="works" id="myworks">
-            <div class="workscontainer">
-                ,<div class="projecttitle">
-                    <h1 class="aboutname">My recent</h1>
-                    <h1 class="abouttitle"> works </h1>
+
+        </div>
+
+        <div class="hero-image-container">
+            <div class="glow"></div>
+            <img src="hero.png" alt="Hero image" class="heroimg">
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="aboutme" id="aboutme">
+
+        <div class="about-image-container">
+            <img src="me.png" alt="About me image" class="aboutmeimg">
+        </div>
+
+        <div class="textcontainer">
+
+            <div class="texttitle">
+                <h2 class="aboutname">About</h2>
+                <h2 class="abouttitle">Me</h2>
+            </div>
+
+            <div class="blue-line"></div>
+
+            <p class="aboutmepar">
+                Hey, I'm Mohammed, a boy who loves technology and wants
+                to join an artificial intelligence university in the future.
+                I'm passionate about sports, especially bodybuilding and
+                boxing, and I love discovering new experiences and learning
+                new skills.
+            </p>
+
+            <div class="about-cards">
+
+                <div class="mini-card">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Development</h3>
+                    <p>Learning software development and programming.</p>
                 </div>
-                <ul>
-                    <li>
-                     <a href="https://www.instagram.com/cocat_ilo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank"> <img class="worksimg" src="cocaT.png"</a>
 
-                    </li>
-                    <li>
-                        <a href="https://canva.link/nxgyt6fz7cpynni " target="_blank"><img class="worksimg" src="canva.jpg" alt="disignes "></a>
-                </ul>
+                <div class="mini-card">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>AI</h3>
+                    <p>Interested in artificial intelligence and technology.</p>
+                </div>
 
-
+                <div class="mini-card">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    <h3>Sports</h3>
+                    <p>Passionate about bodybuilding and boxing.</p>
+                </div>
 
             </div>
 
+        </div>
 
+    </section>
 
-           </section>
-           <section class="contactcontainer" id="contactme">
-            <div class="socialmedia"> 
-             <h1 class="aboutname">Contact</h1>
-             <h1 class="abouttitle">me</h1>
-             <a href="https://instagram.com/mk07_04_" target="_blank">
-                 <i class="fab fa-instagram"></i>
+    <!-- MY WORKS -->
+    <section class="works" id="myworks">
 
-                <img src="insta.jpg" alt="my insta">
-             </a>
-             <a href="https://tiktok.com/@moha_kh_19" target="_blank">
-    <i class="fab fa-tiktok"></i>
+        <div class="workscontainer">
 
-                <img src="titok.jpg" alt="my tiktok"></a>
-                <a href="https://snapchat.com/add/mk07-04" target="_blank">
-    <i class="fab fa-snapchat"></i>
-
-                <img src="snap.jpg" alt="my snap"></a>
+            <div class="projecttitle">
+                <h2 class="aboutname">My Recent</h2>
+                <h2 class="abouttitle">Works</h2>
             </div>
 
-           </section>
-           <hr/>
-           <footer>
-            <p> Built by Mohemad kheloui </p>
-           </footer>
-   </body>
-</html> 
+            <div class="blue-line"></div>
+
+            <p class="section-description">
+                Some of my creative projects and designs.
+            </p>
+
+            <ul>
+
+                <li class="project-card">
+
+                    <a
+                        href="https://www.instagram.com/cocat_ilo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+
+                        <div class="project-image">
+                            <img
+                                class="worksimg"
+                                src="cocaT.png"
+                                alt="CocaT project"
+                            >
+                        </div>
+
+                        <h3>CocaT</h3>
+
+                        <p>
+                            Visit Project
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </p>
+
+                    </a>
+
+                </li>
+
+                <li class="project-card">
+
+                    <a
+                        href="https://canva.link/nxgyt6fz7cpynni"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+
+                        <div class="project-image">
+                            <img
+                                class="worksimg"
+                                src="canva.jpg"
+                                alt="Canva designs"
+                            >
+                        </div>
+
+                        <h3>Creative Designs</h3>
+
+                        <p>
+                            View Designs
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </p>
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCES -->
+    <section class="experiences" id="experiences">
+
+        <div class="experiences-container">
+
+            <div class="projecttitle">
+                <h2 class="aboutname">My</h2>
+                <h2 class="abouttitle">Experiences</h2>
+            </div>
+
+            <div class="blue-line"></div>
+
+            <p class="section-description">
+                Projects and experiences that helped me grow.
+            </p>
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+
+                <div class="experience-info">
+
+                    <span class="experience-label">
+                        WEB PROJECT
+                    </span>
+
+                    <h3>Orient KF</h3>
+
+                    <p>
+                        A web project developed as part of my practical
+                        experience in designing and building websites.
+                    </p>
+
+                    <a
+                        href="https://orient-kf.netlify.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="visit-btn"
+                    >
+                        Visit Experience
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contactcontainer" id="contactme">
+
+        <div class="social-title">
+
+            <h2 class="aboutname">Contact</h2>
+            <h2 class="abouttitle">Me</h2>
+
+            <div class="blue-line center-line"></div>
+
+        </div>
+
+        <p class="section-description">
+            Let's connect and create something great together.
+        </p>
+
+        <div class="socialmedia">
+
+            <a
+                href="https://instagram.com/mk07_04_"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+            >
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+
+            <a
+                href="https://tiktok.com/@moha_kh_19"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+            >
+                <i class="fab fa-tiktok"></i>
+                <span>TikTok</span>
+            </a>
+
+            <a
+                href="https://snapchat.com/add/mk07-04"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Snapchat"
+            >
+                <i class="fab fa-snapchat"></i>
+                <span>Snapchat</span>
+            </a>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            Built by <span>Mohemad Kheloui</span>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
